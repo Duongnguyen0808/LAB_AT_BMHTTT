@@ -1,3 +1,1 @@
-ten = input("Nhap ten cua ban: ")
-print(f"Xin chao {ten}!")
-print("Lab 6 bat dau!")
+# TODO: Dan code hello.py tu file Word vao day
